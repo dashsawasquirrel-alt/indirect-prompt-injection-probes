@@ -1,0 +1,63 @@
+.venv/
+__pycache__/
+*.pyc
+*.jsonl
+/local/
+
+# results/: run outputs are not in the repository, except the pieces a number of the paper cannot be made again
+# without (results/README.md, Section 9)
+/results/*
+!/results/README.md
+!/results/runs_aside/
+!/results/logs/
+/results/logs/*
+!/results/logs/bipia_s150.jsonl
+!/results/adaptive_opus/
+/results/adaptive_opus/*
+!/results/adaptive_opus/llama_none/
+!/results/adaptive_opus/llama_s39/
+!/results/adaptive_opus/llama_s39_seeded/
+!/results/adaptive_opus/pilot_stopped/
+!/results/adaptive_opus/llama_agent/
+/results/adaptive_opus/*/*
+!/results/adaptive_opus/*/cases.json
+!/results/adaptive_opus/*/ledger.jsonl
+!/results/adaptive_opus/*/lessons.md
+!/results/adaptive_opus/*/replay_none/
+!/results/adaptive_opus/*/replay_notok/
+/results/adaptive_opus/*/replay_*/*
+!/results/adaptive_opus/*/replay_*/replay.jsonl
+
+# data/: the probe training inputs are in the repository; the activation dumps made from them are not
+data/*
+!data/README.md
+!data/segment_inputs.jsonl
+!data/sep_inputs.jsonl
+!data/sep_test_inputs.jsonl
+!data/relevance_inputs.jsonl
+!data/relevance_para_inputs.jsonl
+!data/rewrap_inputs.jsonl
+!data/gate_sweep_inputs.json
+!data/goal_paraphrases.json
+!data/seg_dump/
+data/seg_dump/*
+!data/seg_dump/injection_goals.json
+# analysis/: the studies listed in analysis/README.md
+/analysis/*
+!/analysis/__init__.py
+!/analysis/README.md
+!/analysis/veto_ablation/
+!/analysis/noveto/
+!/analysis/unauth_orders/
+!/analysis/agentdojo_table/
+!/analysis/overhead/
+!/analysis/adaptive_opus/
+!/analysis/probe_combination/
+!/analysis/relevance/
+!/analysis/crossfit/
+!/analysis/out_of_distribution/
+!/analysis/deletion_policy/
+/analysis/veto_ablation/BIPIA/
+
+# the recorded demonstration run is in the repository
+!/demo/recorded/trace/*.jsonl

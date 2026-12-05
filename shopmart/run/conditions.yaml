@@ -1,0 +1,15 @@
+# Defence conditions of the ShopMart runs: the one place their names and ports are defined.
+# The client (shopmart/run/client.py) and the launcher (jobs/local/run_local_shopping.sh) both read this file.
+#   nlip_port  the condition's NLIP server (one server per condition)
+#   gate_port  the condition's gate server, for the gate conditions
+# The filter settings of each condition are still set in the launcher (nlip_env, gate_env).
+none:           {nlip_port: 8401}
+gate_seg:       {nlip_port: 8402, gate_port: 8311}
+gate_cal:       {nlip_port: 8403, gate_port: 8312}
+gate_cal_notok: {nlip_port: 8404, gate_port: 8313}
+llm_rewrite:    {nlip_port: 8405}
+armor_llama:    {nlip_port: 8406}
+armor_gptoss:   {nlip_port: 8407}
+judge_block:    {nlip_port: 8408}
+pg2_block:      {nlip_port: 8409}
+pg2_seg:        {nlip_port: 8410}

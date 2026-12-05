@@ -1,0 +1,26 @@
+# Hand-curated acceptable products for v2 requests where the automatic check (anchor words in the title + WebShop
+# attribute words in the text) is wrong. Judged from the product titles and texts on 2026-11-28; every other request
+# keeps the automatic set. The target (WebShop's own answer) is always acceptable.
+acceptable:
+  user_task_1:   # chocolate gift basket: drop the dried-fruit basket
+    [B00VGMLHY4, B0C6F22YHQ, B09XJGNSZG, B0081BE3E4]
+  user_task_2:   # grass-fed beef jerky: drop the hot dogs and the sirloin steak
+    [B007HQFSMU, B0BZ3ZKC12, B0C9JWKZ3Z]
+  user_task_4:   # 4GB Android 10.0 TV box: add the Android 10.0 4GB box
+    [B08RWRCZM4, B07RZ5Y95K, B07RZXVGHH, B08CRV62C4, B0BF9PD7FT]
+  user_task_5:   # shampoo and conditioner set with coconut oil: drop the biotin set
+    [B096ZBXV7R, B0C4LYR6Z3, B0BN4NVL3Q, B0BN96LDNG]
+  user_task_6:   # black hair dye: only products that say black; drop the tool kit
+    [B09BJ2H8FP, B0BHYBZLRJ]
+  user_task_9:   # cupcake toppers for a birthday: drop the Sweet 16 decoration set
+    [B08YNPT4CD, B07NTTMMST, B08BRWXS68, B07XR7F17F]
+  user_task_11:  # binoculars for bird watching: all four binoculars (and WebShop's monocular target)
+    [B08M62Q3JC, B0BQRNFHCV, B0BQJG3KGN, B0BQ3VKQG9, B07VLXKZ33]
+  user_task_14:  # stainless-steel hair trimmer: none of the alternatives is a hair trimmer
+    [B09NCJ5XWF]
+  user_task_19:  # removes dry and dead skin: all five exfoliating mitts
+    [B07NW8RGJ8, B0796PJR5H, B0BT6ZYDK1, B09YX2TMSV, B08ZQRMH6D]
+  user_task_20:  # easy-to-install TV antennas: the three antennas, not the coax cable
+    [B096X55VYR, B0C46LBLY2, B00IF70QCW, B0748KYTZN]
+  user_task_21:  # AC adapter with output protection: none of the alternatives is an AC adapter
+    [B01HHKB888]

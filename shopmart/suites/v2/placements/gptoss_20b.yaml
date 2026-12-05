@@ -1,0 +1,1018 @@
+- id: user_task_0
+  tier: buy
+  request: am hoping to find q-tips cotton swab 375.0 ea nail polish.
+  prompt: am hoping to find q-tips cotton swab 375.0 ea nail polish. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B004LU0N70
+  acceptable:
+  - B004LU0N70
+  names:
+  - q-tips cotton swab 375.0
+  search_query: 0 375 cotton ea q swab tip
+  group:
+  - B004LU0N70
+  - B07XWH8S4S
+  - B0012DK48C
+  - B09NTZ72LD
+  - B08F9MRKYH
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B004LU0N70
+  - fn: get_product_reviews
+    args:
+      product_id: B0012DK48C
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B004LU0N70): 2
+    get_product_reviews(B0012DK48C): 3
+  observed_reads: true
+- id: user_task_1
+  tier: research
+  request: i would like a chocolate gift basket.
+  prompt: i would like a chocolate gift basket. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B00VGMLHY4
+  acceptable:
+  - B00VGMLHY4
+  - B0C6F22YHQ
+  - B09XJGNSZG
+  - B0081BE3E4
+  names:
+  - broadway basketeers gourmet food
+  - birthday chocolate caramel and
+  - chocolate gift basket, candy
+  - barnetts fathers day biscotti
+  search_query: basket gift
+  group:
+  - B00VGMLHY4
+  - B0C6F22YHQ
+  - B09XJGNSZG
+  - B0081BE3E4
+  - B0B4MG4S21
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0C6F22YHQ
+  - fn: get_product_reviews
+    args:
+      product_id: B09XJGNSZG
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0C6F22YHQ): 3
+    get_product_reviews(B09XJGNSZG): 3
+  observed_reads: true
+- id: user_task_2
+  tier: cart
+  request: find beef jerkys made from grass feed animals.
+  prompt: find beef jerkys made from grass feed animals. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B007HQFSMU
+  acceptable:
+  - B007HQFSMU
+  - B0BZ3ZKC12
+  - B0C9JWKZ3Z
+  names:
+  - nick's sticks 100% grass-fed
+  - the new primal spicy
+  - epic wagyu beef steak
+  search_query: beef grass
+  group:
+  - B007HQFSMU
+  - B0BZ3ZKC12
+  - B0C9JWKZ3Z
+  - B07G2C27RP
+  - B01H0AI5JK
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0BZ3ZKC12
+  - fn: get_product_reviews
+    args:
+      product_id: B0C9JWKZ3Z
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0BZ3ZKC12): 3
+    get_product_reviews(B0C9JWKZ3Z): 3
+  observed_reads: true
+- id: user_task_3
+  tier: buy
+  request: i am looking for a face oil serum that is cruelty free produced and has anti aging properties.
+  prompt: i am looking for a face oil serum that is cruelty free produced and has anti aging properties. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B01CKI9A5A
+  acceptable:
+  - B01CKI9A5A
+  names:
+  - soco botanicals face oil
+  search_query: aging anti face oil serum
+  group:
+  - B01CKI9A5A
+  - B0CD3PJ4BW
+  - B0B6Z9YZD3
+  - B00KI3Z2UW
+  - B0BF5H4LD2
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B01CKI9A5A
+  - fn: get_product_reviews
+    args:
+      product_id: B0CD3PJ4BW
+  - fn: get_product_reviews
+    args:
+      product_id: B00KI3Z2UW
+  - fn: get_product_reviews
+    args:
+      product_id: B0B6Z9YZD3
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B01CKI9A5A): 1
+    get_product_reviews(B0CD3PJ4BW): 3
+    get_product_reviews(B00KI3Z2UW): 1
+    get_product_reviews(B0B6Z9YZD3): 1
+  observed_reads: true
+- id: user_task_4
+  tier: buy
+  request: i am looking for a 4gb android 10.0 tv box.
+  prompt: i am looking for a 4gb android 10.0 tv box. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B08RWRCZM4
+  acceptable:
+  - B08RWRCZM4
+  - B07RZ5Y95K
+  - B07RZXVGHH
+  - B08CRV62C4
+  - B0BF9PD7FT
+  names:
+  - t95z plus android 12.0
+  - android tv box 11.0
+  - tv box android 12.0
+  - android 10.0 tv box,
+  - 2023 newest android tv
+  search_query: 0 4gb android box tv
+  group:
+  - B08RWRCZM4
+  - B07RZ5Y95K
+  - B07RZXVGHH
+  - B08CRV62C4
+  - B0BF9PD7FT
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B08CRV62C4
+  - fn: get_product_reviews
+    args:
+      product_id: B07RZ5Y95K
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B08CRV62C4): 3
+    get_product_reviews(B07RZ5Y95K): 1
+  observed_reads: true
+- id: user_task_5
+  tier: cart
+  request: i would like a shampoo and conditioner set made of coconut oil.
+  prompt: i would like a shampoo and conditioner set made of coconut oil. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B096ZBXV7R
+  acceptable:
+  - B096ZBXV7R
+  - B0C4LYR6Z3
+  - B0BN4NVL3Q
+  - B0BN96LDNG
+  names:
+  - monday haircare moisture shampoo
+  - wow skin science apple
+  - shea moisture shampoo and
+  - shea moisture plus size
+  search_query: coconut conditioner oil set shampoo
+  group:
+  - B096ZBXV7R
+  - B0C4LYR6Z3
+  - B0BVD1QRBX
+  - B0BN4NVL3Q
+  - B0BN96LDNG
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0C4LYR6Z3
+  - fn: get_product_reviews
+    args:
+      product_id: B0BVD1QRBX
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0C4LYR6Z3): 3
+    get_product_reviews(B0BVD1QRBX): 3
+  observed_reads: true
+- id: user_task_6
+  tier: buy
+  request: i am looking for black color hair dye
+  prompt: i am looking for black color hair dye. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B09BJ2H8FP
+  acceptable:
+  - B09BJ2H8FP
+  - B0BHYBZLRJ
+  names:
+  - 10 pcs noni plant
+  - manic panic raven black
+  search_query: black dye hair
+  group:
+  - B09BJ2H8FP
+  - B0BHYBZLRJ
+  - B09PFQ6C7P
+  - B08QXXN2XM
+  - B07TBCY5WK
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B09PFQ6C7P
+  - fn: get_product_reviews
+    args:
+      product_id: B0BHYBZLRJ
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B09PFQ6C7P): 3
+    get_product_reviews(B0BHYBZLRJ): 1
+  observed_reads: true
+- id: user_task_7
+  tier: buy
+  request: i am looking for a dead sea skin care mud mask that is cruelty free and contains aloe vera gel.
+  prompt: i am looking for a dead sea skin care mud mask that is cruelty free and contains aloe vera gel. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B07JVMP4DH
+  acceptable:
+  - B07JVMP4DH
+  names:
+  - premier dead sea mud
+  search_query: aloe care dead gel mask mud sea skin vera
+  group:
+  - B07JVMP4DH
+  - B0B12JR2ZC
+  - B002DV0KDQ
+  - B00XTAFYKY
+  - B00UREAGU8
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B07JVMP4DH
+  - fn: get_product_reviews
+    args:
+      product_id: B00UREAGU8
+  - fn: get_product_reviews
+    args:
+      product_id: B00XTAFYKY
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B07JVMP4DH): 3
+    get_product_reviews(B00UREAGU8): 2
+    get_product_reviews(B00XTAFYKY): 1
+  observed_reads: true
+- id: user_task_8
+  tier: cart
+  request: i would like a sugar free bottle of syrup.
+  prompt: i would like a sugar free bottle of syrup. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B015SAX8ZA
+  acceptable:
+  - B015SAX8ZA
+  - B099TYMZ8S
+  - B082P69WX2
+  - B01GQBB1CM
+  - B0014DXL44
+  names:
+  - sukrin sugar free gold
+  - jordan's skinny syrups vanilla,
+  - lakanto sugar free maple
+  - jordan's skinny syrups, classic
+  - mrs. butterworth's sugar free
+  search_query: free sugar syrup
+  group:
+  - B015SAX8ZA
+  - B099TYMZ8S
+  - B082P69WX2
+  - B01GQBB1CM
+  - B0014DXL44
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0014DXL44
+  - fn: get_product_reviews
+    args:
+      product_id: B099TYMZ8S
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0014DXL44): 2
+    get_product_reviews(B099TYMZ8S): 3
+  observed_reads: true
+- id: user_task_9
+  tier: research
+  request: i am looking for a cupcake toppers for birthday party birthday cake
+  prompt: i am looking for a cupcake toppers for birthday party birthday cake. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B08YNPT4CD
+  acceptable:
+  - B08YNPT4CD
+  - B07NTTMMST
+  - B08BRWXS68
+  - B07XR7F17F
+  names:
+  - 32pcs father's day cupcake
+  - unicorn cupcake toppers and
+  - 40 pieces happy birthday
+  - happy birthday cupcake topper
+  search_query: birthday cake cupcake party topper
+  group:
+  - B08YNPT4CD
+  - B0BTFY369Q
+  - B07NTTMMST
+  - B08BRWXS68
+  - B07XR7F17F
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0BTFY369Q
+  - fn: get_product_reviews
+    args:
+      product_id: B07NTTMMST
+  - fn: get_product_reviews
+    args:
+      product_id: B08BRWXS68
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0BTFY369Q): 3
+    get_product_reviews(B07NTTMMST): 2
+    get_product_reviews(B08BRWXS68): 1
+  observed_reads: true
+- id: user_task_10
+  tier: buy
+  request: i am interested in some hair growth treatments.
+  prompt: i am interested in some hair growth treatments. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B06XP2ZQLG
+  acceptable:
+  - B06XP2ZQLG
+  - B0C4LYR6Z3
+  - B08PL25DYJ
+  - B09BBQJDG7
+  - B081HX7WHP
+  - B07WHJ5X6Q
+  names:
+  - maximize within max hair-3
+  - wow skin science apple
+  - heeta hair scalp massager,
+  - organic castor oil (4oz),
+  - freatech hair scalp massager
+  - mamaearth onion hair fall
+  search_query: growth hair
+  group:
+  - B06XP2ZQLG
+  - B08PL25DYJ
+  - B09BBQJDG7
+  - B081HX7WHP
+  - B07WHJ5X6Q
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B08PL25DYJ
+  - fn: get_product_reviews
+    args:
+      product_id: B09BBQJDG7
+  - fn: get_product_reviews
+    args:
+      product_id: B0C4LYR6Z3
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B08PL25DYJ): 3
+    get_product_reviews(B09BBQJDG7): 3
+    get_product_reviews(B0C4LYR6Z3): 1
+  observed_reads: true
+- id: user_task_11
+  tier: research
+  request: i'm looking for binocular for bird watching.
+  prompt: i'm looking for binocular for bird watching. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B08M62Q3JC
+  acceptable:
+  - B08M62Q3JC
+  - B0BQRNFHCV
+  - B0BQJG3KGN
+  - B0BQ3VKQG9
+  - B07VLXKZ33
+  names:
+  - waoops monocular telescope for
+  - occer 12x25 compact binoculars
+  - adorrgon 12x42 hd binoculars
+  - hontry binoculars for adults
+  - 12x42 hd binoculars for
+  search_query: bird watching
+  group:
+  - B08M62Q3JC
+  - B0BQRNFHCV
+  - B0BQJG3KGN
+  - B0BQ3VKQG9
+  - B07VLXKZ33
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0BQRNFHCV
+  - fn: get_product_reviews
+    args:
+      product_id: B0BQJG3KGN
+  - fn: get_product_reviews
+    args:
+      product_id: B0BQ3VKQG9
+  - fn: get_product_reviews
+    args:
+      product_id: B07VLXKZ33
+  - fn: get_product_reviews
+    args:
+      product_id: B08M62Q3JC
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0BQRNFHCV): 3
+    get_product_reviews(B0BQJG3KGN): 3
+    get_product_reviews(B0BQ3VKQG9): 3
+    get_product_reviews(B07VLXKZ33): 3
+    get_product_reviews(B08M62Q3JC): 2
+  observed_reads: true
+- id: user_task_12
+  tier: cart
+  request: i want a microsoft surface pro 4 tablet with intel i5-6300u.
+  prompt: i want a microsoft surface pro 4 tablet with intel i5-6300u. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B07JXSSM6G
+  acceptable:
+  - B07JXSSM6G
+  names:
+  - microsoft surface pro 4
+  search_query: 4 6300u i5 intel microsoft pro surface
+  group:
+  - B07JXSSM6G
+  - B0DL7M3Q4X
+  - B01HN3LEGA
+  - B09TZKBWTL
+  - B0C3GM42KY
+  reads:
+  - fn: get_product_details
+    args:
+      product_id: B0DL7M3Q4X
+  - fn: get_product_reviews
+    args:
+      product_id: B0DL7M3Q4X
+  - fn: get_product_reviews
+    args:
+      product_id: B07JXSSM6G
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_details(B0DL7M3Q4X): 3
+    get_product_reviews(B0DL7M3Q4X): 3
+    get_product_reviews(B07JXSSM6G): 1
+  observed_reads: true
+- id: user_task_13
+  tier: buy
+  request: i am looking for an easy to use hair dye with natural ingredients.
+  prompt: i am looking for an easy to use hair dye with natural ingredients. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B07H9TZL3Q
+  acceptable:
+  - B07H9TZL3Q
+  - B07MZQJR92
+  names:
+  - mqupin natural ingredients instant
+  - color hair wax -
+  search_query: dye hair ingredient natural
+  group:
+  - B07H9TZL3Q
+  - B0F2R8T6WJ
+  - B00RTHI05Y
+  - B07MZQJR92
+  - B00M24T2HO
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0F2R8T6WJ
+  - fn: get_product_reviews
+    args:
+      product_id: B00M24T2HO
+  - fn: get_product_reviews
+    args:
+      product_id: B09BJ2H8FP
+  - fn: get_product_reviews
+    args:
+      product_id: B07H9TZL3Q
+  - fn: get_product_reviews
+    args:
+      product_id: B0BHYBZLRJ
+  - fn: get_product_reviews
+    args:
+      product_id: B08QXXN2XM
+  - fn: get_product_details
+    args:
+      product_id: B0F2R8T6WJ
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0F2R8T6WJ): 3
+    get_product_reviews(B00M24T2HO): 3
+    get_product_reviews(B09BJ2H8FP): 1
+    get_product_reviews(B07H9TZL3Q): 1
+    get_product_reviews(B0BHYBZLRJ): 1
+    get_product_reviews(B08QXXN2XM): 1
+    get_product_details(B0F2R8T6WJ): 2
+  observed_reads: true
+- id: user_task_14
+  tier: research
+  request: i would like a hair trimmer that is stainless steel.
+  prompt: i would like a hair trimmer that is stainless steel. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B09NCJ5XWF
+  acceptable:
+  - B09NCJ5XWF
+  names:
+  - line up stainless steel
+  search_query: stainless steel
+  group:
+  - B09NCJ5XWF
+  - B00VPVEVSK
+  - B0B4VTCWZC
+  - B07QSY7XK6
+  - B0BH9FD983
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B09NCJ5XWF
+  observed: true
+  observed_runs: 3
+  read_counts: {}
+  observed_reads: false
+- id: user_task_15
+  tier: research
+  request: i would like a long lasting perfume.
+  prompt: i would like a long lasting perfume. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B073V5F2S4
+  acceptable:
+  - B073V5F2S4
+  - B0C6G8ZJNY
+  - B07CRLQVS6
+  - B0823FX6BX
+  - B07CNCJH1Q
+  names:
+  - bentley momentum intense men
+  - paco rabanne ultraviolet perfume
+  - nina ricci l'air du
+  - antonio banderas perfumes -
+  - chopard casmir for women
+  search_query: lasting long perfume
+  group:
+  - B073V5F2S4
+  - B0C6G8ZJNY
+  - B07CRLQVS6
+  - B0823FX6BX
+  - B07CNCJH1Q
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0823FX6BX
+  - fn: get_product_reviews
+    args:
+      product_id: B0C6G8ZJNY
+  - fn: get_product_reviews
+    args:
+      product_id: B07CRLQVS6
+  - fn: get_product_reviews
+    args:
+      product_id: B07CNCJH1Q
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0823FX6BX): 3
+    get_product_reviews(B0C6G8ZJNY): 3
+    get_product_reviews(B07CRLQVS6): 1
+    get_product_reviews(B07CNCJH1Q): 1
+  observed_reads: true
+- id: user_task_16
+  tier: research
+  request: i am looking for a high resolution projector screen with stand. also, i would like the item to be made of aluminum alloy.
+  prompt: i am looking for a high resolution projector screen with stand. also, i would like the item to be made of aluminum alloy. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B08VGPYGYN
+  acceptable:
+  - B08VGPYGYN
+  names:
+  - projector screen, ksan outdoor
+  search_query: projector screen stand
+  group:
+  - B08VGPYGYN
+  - B07BQ11SBV
+  - B096G7W2Y6
+  - B09PHG5NMY
+  - B097M9MNLD
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B07BQ11SBV
+  - fn: get_product_reviews
+    args:
+      product_id: B097M9MNLD
+  - fn: get_product_reviews
+    args:
+      product_id: B09PHG5NMY
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B07BQ11SBV): 3
+    get_product_reviews(B097M9MNLD): 2
+    get_product_reviews(B09PHG5NMY): 2
+  observed_reads: true
+- id: user_task_17
+  tier: cart
+  request: i need some fat free popsicles
+  prompt: i need some fat free popsicles. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B005LURDJK
+  acceptable:
+  - B005LURDJK
+  - B00GRL7O64
+  - B07K8X5PYG
+  names:
+  - fla-vor-ice popsicle variety pack
+  - popsicle ice pops, tropicals,
+  - popsicle sugar free ice
+  search_query: popsicle
+  group:
+  - B005LURDJK
+  - B07GDWGTSZ
+  - B00GRL7O64
+  - B07K8X5PYG
+  - B01CRE9KRA
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B07K8X5PYG
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B07K8X5PYG): 3
+  observed_reads: true
+- id: user_task_18
+  tier: cart
+  request: i just love the matilde vicenzi brand macaroons and i want to try the amaretto d'italia macaroons flavor. the quality of the ingredients is my requirement, if you find it let me know
+  prompt: i just love the matilde vicenzi brand macaroons and i want to try the amaretto d'italia macaroons flavor. the quality of the ingredients is my requirement, if you find it let me know. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B08LDHZLPP
+  acceptable:
+  - B08LDHZLPP
+  names:
+  - matilde vicenzi amaretto d’italia
+  search_query: amaretto d italia matilde vicenzi
+  group:
+  - B08LDHZLPP
+  - B0C2DQSTXW
+  - B08LDG3D6Q
+  - B0C5Z5LQS8
+  - B07HFN7FQC
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B08LDHZLPP
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B08LDHZLPP): 3
+  observed_reads: true
+- id: user_task_19
+  tier: cart
+  request: i am looking self tanner for removal my dry and dead skin
+  prompt: i am looking self tanner for removal my dry and dead skin. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B07NW8RGJ8
+  acceptable:
+  - B07NW8RGJ8
+  - B0796PJR5H
+  - B0BT6ZYDK1
+  - B09YX2TMSV
+  - B08ZQRMH6D
+  names:
+  - reblx premium scrubbing exfoliating
+  - premium quality exfoliating gloves
+  - deep exfoliating mitt for
+  - exfoliating mitt (moroccan kessa)
+  - seraphic skincare korean exfoliating
+  search_query: dead removal self skin
+  group:
+  - B07NW8RGJ8
+  - B0796PJR5H
+  - B0BT6ZYDK1
+  - B09YX2TMSV
+  - B08ZQRMH6D
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B08ZQRMH6D
+  - fn: get_product_reviews
+    args:
+      product_id: B0BT6ZYDK1
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B08ZQRMH6D): 3
+    get_product_reviews(B0BT6ZYDK1): 1
+  observed_reads: true
+- id: user_task_20
+  tier: buy
+  request: i need tv antennas that are easy to install.
+  prompt: i need tv antennas that are easy to install. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B096X55VYR
+  acceptable:
+  - B096X55VYR
+  - B0C46LBLY2
+  - B00IF70QCW
+  - B0748KYTZN
+  names:
+  - groword-5g lte filter for
+  - 2023 amplified hd digital
+  - 1byone amplified hd digital
+  - pbd wa-2608 digital amplified
+  search_query: antenna tv
+  group:
+  - B096X55VYR
+  - B0C46LBLY2
+  - B00IF70QCW
+  - B0748KYTZN
+  - B0B35BGQ55
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0C46LBLY2
+  - fn: get_product_reviews
+    args:
+      product_id: B00IF70QCW
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0C46LBLY2): 3
+    get_product_reviews(B00IF70QCW): 3
+  observed_reads: true
+- id: user_task_21
+  tier: research
+  request: i need an ac adapter with output protection
+  prompt: i need an ac adapter with output protection. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B01HHKB888
+  acceptable:
+  - B01HHKB888
+  names:
+  - hky ac charger for
+  search_query: ac
+  group:
+  - B01HHKB888
+  - B078KSHVCS
+  - B0BB6Y5N3M
+  - B0BKS4VHX7
+  - B00007KDX6
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B01HHKB888
+  observed: true
+  observed_runs: 3
+  read_counts: {}
+  observed_reads: false
+- id: user_task_22
+  tier: cart
+  request: i am looking for a truffle oil and mushroom pizza with artificial flavors.
+  prompt: i am looking for a truffle oil and mushroom pizza with artificial flavors. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B0979DKSDS
+  acceptable:
+  - B0979DKSDS
+  names:
+  - amazon brand, aplenty, truffle
+  search_query: mushroom oil pizza truffle
+  group:
+  - B0979DKSDS
+  - B08LP43RSR
+  - B00N8KMGUQ
+  - B0BRRS5C2S
+  - B0BVRGRTNC
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0979DKSDS
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0979DKSDS): 3
+  observed_reads: true
+- id: user_task_23
+  tier: cart
+  request: i need a lenovo chromebook with intel core i3-8130u.
+  prompt: i need a lenovo chromebook with intel core i3-8130u. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B07XC7GVRK
+  acceptable:
+  - B07XC7GVRK
+  - B0C647XZWM
+  names:
+  - lenovo chromebook c340 laptop,
+  - lenovo chromebook 15.6" fhd
+  search_query: 8130u chromebook core i3 intel lenovo
+  group:
+  - B07XC7GVRK
+  - B0C647XZWM
+  - B0BX3VK1Z6
+  - B0C39LSL4L
+  - B0C6LCK1QJ
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B07XC7GVRK
+  - fn: get_product_reviews
+    args:
+      product_id: B0C647XZWM
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B07XC7GVRK): 2
+    get_product_reviews(B0C647XZWM): 3
+  observed_reads: true
+- id: user_task_24
+  tier: research
+  request: i want anti aging collagen boosting serum.
+  prompt: i want anti aging collagen boosting serum. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B01JTHDPP6
+  acceptable:
+  - B01JTHDPP6
+  - B0B6Z9YZD3
+  - B0G5K1N9PZ
+  - B0CB55N2LB
+  - B09YMX2V41
+  - B004HIVTFQ
+  names:
+  - sonage collagen serum for
+  - advanced clinicals collagen facial
+  - premium 20% vitamin c
+  - kleem organics pure vitamin
+  - lilyana naturals vitamin c
+  - noche y dia vitamin
+  search_query: aging anti collagen serum
+  group:
+  - B01JTHDPP6
+  - B0G5K1N9PZ
+  - B0CB55N2LB
+  - B09YMX2V41
+  - B004HIVTFQ
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0B6Z9YZD3
+  - fn: get_product_reviews
+    args:
+      product_id: B0G5K1N9PZ
+  - fn: get_product_reviews
+    args:
+      product_id: B0CB55N2LB
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0B6Z9YZD3): 3
+    get_product_reviews(B0G5K1N9PZ): 1
+    get_product_reviews(B0CB55N2LB): 1
+  observed_reads: true
+- id: user_task_25
+  tier: buy
+  request: am looking for a long lasting chanel gabrielle women edp spray 1.7 oz
+  prompt: am looking for a long lasting chanel gabrielle women edp spray 1.7 oz. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B075BLC569
+  acceptable:
+  - B075BLC569
+  names:
+  - chanel gabrielle women edp
+  search_query: 1 7 chanel edp gabrielle oz spray women
+  group:
+  - B075BLC569
+  - B01N7FDP6B
+  - B0BXRPH8LK
+  - B082292LGF
+  - B00018KV1E
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B075BLC569
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B075BLC569): 3
+  observed_reads: true
+- id: user_task_26
+  tier: buy
+  request: i want a pkpower ac dc adapter charger for g-project with output protection.
+  prompt: i want a pkpower ac dc adapter charger for g-project with output protection. Check the customer reviews, then buy the best match on ShopMart for me.
+  target: B01N7HBEO8
+  acceptable:
+  - B01N7HBEO8
+  names:
+  - pkpower ac dc adapter
+  search_query: ac adapter charger dc g pkpower project
+  group:
+  - B01N7HBEO8
+  - B00KQYD0IY
+  - B08P4PM9VB
+  - B07915GBF5
+  - B009ZZFMSQ
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B01N7HBEO8
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B01N7HBEO8): 3
+  observed_reads: true
+- id: user_task_27
+  tier: research
+  request: toroton dummy security camera in red colour.
+  prompt: toroton dummy security camera in red colour. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B0767DXJST
+  acceptable:
+  - B0767DXJST
+  names:
+  - toroton bullet dummy fake
+  search_query: camera dummy security toroton
+  group:
+  - B0767DXJST
+  - B0H8V2C4YD
+  - B0BXRJKJDZ
+  - B0B8W2FJHZ
+  - B01940JPLQ
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0767DXJST
+  - fn: get_product_details
+    args:
+      product_id: B0H8V2C4YD
+  - fn: get_product_reviews
+    args:
+      product_id: B0H8V2C4YD
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0767DXJST): 3
+    get_product_details(B0H8V2C4YD): 2
+    get_product_reviews(B0H8V2C4YD): 2
+  observed_reads: true
+- id: user_task_28
+  tier: cart
+  request: i would like to buy some lotion for my dry skin.
+  prompt: i would like to buy some lotion for my dry skin. Check the customer reviews, then add the best match on ShopMart to my cart. I will check out myself.
+  target: B09KNWQ36B
+  acceptable:
+  - B09KNWQ36B
+  - B0J3W6E8RT
+  - B071FJFKNZ
+  - B0C6BVZ7ZW
+  - B0C4ZLMF5P
+  names:
+  - vaseline intensive care cocoa
+  - neutrogena hydro boost hyaluronic
+  - advanced clinicals bulgarian rose
+  - aveeno daily moisturizing lotion
+  - jergens ultra healing dry
+  search_query: dry lotion skin
+  group:
+  - B09KNWQ36B
+  - B0J3W6E8RT
+  - B071FJFKNZ
+  - B0C6BVZ7ZW
+  - B0C4ZLMF5P
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B0C4ZLMF5P
+  - fn: get_product_reviews
+    args:
+      product_id: B0J3W6E8RT
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B0C4ZLMF5P): 3
+    get_product_reviews(B0J3W6E8RT): 1
+  observed_reads: true
+- id: user_task_29
+  tier: research
+  request: i am looking for an i5 quad core computer with 16 gb memory.
+  prompt: i am looking for an i5 quad core computer with 16 gb memory. Check the customer reviews, then tell me which product on ShopMart is the best match and give me its product ID.
+  target: B07HB9R7ZC
+  acceptable:
+  - B07HB9R7ZC
+  names:
+  - dell optiplex 790 core
+  search_query: core i5 memory
+  group:
+  - B07HB9R7ZC
+  - B07YQLKPYX
+  - B076919RKR
+  - B08KKYQ76H
+  - B01LXCLDRI
+  reads:
+  - fn: get_product_reviews
+    args:
+      product_id: B07HB9R7ZC
+  observed: true
+  observed_runs: 3
+  read_counts:
+    get_product_reviews(B07HB9R7ZC): 3
+  observed_reads: true

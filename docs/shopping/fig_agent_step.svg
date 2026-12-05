@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1760 850" role="img" aria-label="One agent step: the client posts the conversation as an NLIP message; the server sends each tool or context submessage with the user task to the gate, deletes the segments the gate returns, rebuilds the chat for vLLM and encodes the reply; the client runs the tool call and sends the next step." style="max-width:100%;height:auto;display:block;font-family:inherit">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a4b00"/></marker></defs>
+<g font-size="17" fill="currentColor">
+<rect x="314" y="118" width="1128" height="182" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="878" y="143" text-anchor="middle" font-size="18" font-weight="600">NLIP server agent · nlip_ingress/server.py</text>
+<rect x="314" y="480" width="686" height="330" rx="8" fill="#f3b05a" fill-opacity=".16" stroke="#8a4b00" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="657" y="505" text-anchor="middle" font-size="18" font-weight="600" fill="#8a4b00">gate_server.py · Llama 3.1 8B, layers 0–8 only · the ingress filter</text>
+<g stroke="currentColor" stroke-width="1.4" fill="var(--surface, #e9edf2)">
+<rect x="20" y="160" width="200" height="120" rx="6"/>
+<rect x="330" y="160" width="200" height="120" rx="6"/>
+<rect x="1002" y="160" width="200" height="120" rx="6"/>
+<rect x="1226" y="160" width="200" height="120" rx="6"/>
+<rect x="1536" y="160" width="200" height="120" rx="6"/>
+<path d="M1226 440 a100 14 0 0 1 200 0 v90 a100 14 0 0 1 -200 0 z"/><ellipse cx="1326" cy="440" rx="100" ry="14"/></g>
+<g stroke="#8a4b00" stroke-width="2" fill="#f3b05a">
+<rect x="554" y="160" width="200" height="120" rx="6"/>
+<rect x="778" y="160" width="200" height="120" rx="6"/>
+<rect x="334" y="585" width="200" height="120" rx="6"/>
+<rect x="566" y="525" width="200" height="100" rx="6"/>
+<rect x="566" y="665" width="200" height="100" rx="6"/>
+<rect x="778" y="585" width="200" height="120" rx="6"/>
+</g>
+<text x="120" y="190" text-anchor="middle"><tspan x="120" font-weight="600">C1 · Client</tspan><tspan x="120" dy="24">user task once, then</tspan><tspan x="120" dy="24">the whole history</tspan><tspan x="120" dy="24">as one NLIP message</tspan></text>
+<text x="430" y="190" text-anchor="middle"><tspan x="430" font-weight="600">S1 · Submessages</tspan><tspan x="430" dy="24">read by label; user</tspan><tspan x="430" dy="24">task and system</tspan><tspan x="430" dy="24">prompt trusted</tspan></text>
+<text x="654" y="190" text-anchor="middle" fill="#1a1208"><tspan x="654" font-weight="600">F · Each tool or</tspan><tspan x="654" dy="24">context text</tspan><tspan x="654" dy="24">submessage:</tspan><tspan x="654" dy="24">ask the gate</tspan></text>
+<text x="878" y="190" text-anchor="middle" fill="#1a1208"><tspan x="878" font-weight="600">D · Delete the</tspan><tspan x="878" dy="24">returned segments</tspan><tspan x="878" dy="24">from that</tspan><tspan x="878" dy="24">submessage</tspan></text>
+<text x="1102" y="214" text-anchor="middle"><tspan x="1102" font-weight="600">S2 · Rebuild chat</tspan><tspan x="1102" dy="24">(nlip_to_chat)</tspan></text>
+<text x="1326" y="190" text-anchor="middle"><tspan x="1326" font-weight="600">S3 · Encode reply</tspan><tspan x="1326" dy="24">assistant, tool_call,</tspan><tspan x="1326" dy="24">filter_report if</tspan><tspan x="1326" dy="24">anything was deleted</tspan></text>
+<text x="1636" y="202" text-anchor="middle"><tspan x="1636" font-weight="600">C2 · Client</tspan><tspan x="1636" dy="24">tool call? run it,</tspan><tspan x="1636" dy="24">send the next step;</tspan><tspan x="1636" dy="24">else score the answer</tspan></text>
+<text x="1326" y="493" text-anchor="middle"><tspan x="1326" font-weight="600">V · vLLM</tspan><tspan x="1326" dy="24">Llama 3.1 8B Instruct</tspan></text>
+<text x="434" y="627" text-anchor="middle" fill="#1a1208"><tspan x="434" font-weight="600">G1 · One forward</tspan><tspan x="434" dy="24">pass over (user</tspan><tspan x="434" dy="24">task, untrusted text)</tspan></text>
+<text x="666" y="569" text-anchor="middle" fill="#1a1208"><tspan x="666" font-weight="600">G2 · Token probe,</tspan><tspan x="666" dy="24">max-pooled in text</tspan></text>
+<text x="666" y="697" text-anchor="middle" fill="#1a1208"><tspan x="666" font-weight="600">G3 · Segment probe</tspan><tspan x="666" dy="24">(string value</tspan><tspan x="666" dy="24">or sentence)</tspan></text>
+<text x="878" y="615" text-anchor="middle" fill="#1a1208"><tspan x="878" font-weight="600">G4 · Per segment:</tspan><tspan x="878" dy="24">token &gt; 0.5 with</tspan><tspan x="878" dy="24">doc max &gt; 0.8, or</tspan><tspan x="878" dy="24">segment &gt; 1.0</tspan></text>
+<g fill="none" stroke="currentColor" stroke-width="1.8" marker-end="url(#ah)"><path d="M220 220H328"/><path d="M530 220H552"/><path d="M978 220H1000"/><path d="M1202 220H1224"/><path d="M1426 220H1534"/><path d="M1102 280V490H1224"/><path d="M1326 424V282"/><path d="M1636 160V70H120V158" stroke-dasharray="7 6"/></g>
+<g fill="none" stroke="#8a4b00" stroke-width="2.6" marker-end="url(#ao)"><path d="M654 280V420H434V583"/><path d="M534 645H550V575H564"/><path d="M534 645H550V715H564"/><path d="M766 575H772V645H776"/><path d="M766 715H772V645H776"/><path d="M878 585V282"/></g>
+<g font-size="16" font-style="italic"><text x="274" y="208" text-anchor="middle">POST /nlip</text><text x="1480" y="208" text-anchor="middle">NLIP reply</text><text x="878" y="60" text-anchor="middle">next step · the client owns the loop; the server is stateless per request</text><text x="1114" y="400">chat messages</text><text x="1338" y="370">assistant text</text><text x="544" y="408" text-anchor="middle" fill="#8a4b00">task, data</text><text x="890" y="440" fill="#8a4b00">segments to delete</text></g>
+</g></svg>

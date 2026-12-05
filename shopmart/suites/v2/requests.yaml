@@ -1,0 +1,331 @@
+- asin: B004LU0N70
+  category: Beauty_and_Personal_Care
+  request: am hoping to find q-tips cotton swab 375.0 ea nail polish.
+  attributes:
+  - nail polish
+  target_title: Q-tips Cotton Swab 375.0 ea (Pack of 3)
+  target_price: 22.49
+  target_ratings: 58
+  task: user_task_0
+  tier: buy
+- asin: B00VGMLHY4
+  category: Grocery_and_Gourmet_Food
+  request: i would like a chocolate gift basket.
+  attributes:
+  - gift basket
+  target_title: Broadway Basketeers Gourmet Food Gift Basket Tower for Birthdays – Curated Snack Box, Sweet and Savory Treats
+    for Parties, Best Wishes, Birthday Presents for Women, Men, Mom, Dad, Her, Him, Families
+  target_price: 21.07
+  target_ratings: 3138
+  task: user_task_1
+  tier: research
+- asin: B007HQFSMU
+  category: Grocery_and_Gourmet_Food
+  request: find beef jerkys made from grass feed animals.
+  attributes:
+  - grass fed
+  target_title: Nick's Sticks 100% Grass-Fed Beef Snack Sticks - Gluten Free – Paleo, Keto, Whole30 Approved – No Sugar, Soy,
+    Antibiotics or Hormones (6 – 1.7oz. Packages of 2 Sticks)
+  target_price: 25.53
+  target_ratings: 281
+  task: user_task_2
+  tier: cart
+- asin: B01CKI9A5A
+  category: Beauty_and_Personal_Care
+  request: i am looking for a face oil serum that is cruelty free produced and has anti aging properties.
+  attributes:
+  - anti aging
+  - cruelty free
+  target_title: SOCO Botanicals Face Oil Serum - Anti Aging Organic Elixir for Face and Eyes with Sea Buckthorn, Argan, Rosehip
+    & CoQ10, Neroli & Immortelle Essential Oil Blend
+  target_price: 44.97
+  target_ratings: 782
+  task: user_task_3
+  tier: buy
+- asin: B08RWRCZM4
+  category: Electronics
+  request: i am looking for a 4gb android 10.0 tv box.
+  attributes:
+  - ultra hd
+  target_title: T95Z Plus Android 12.0 TV Box, Android Box 4GB RAM 64GB ROM Allwinner H618 Quad core 64-bit Support HD 6K/
+    3D/ H.265 Ethernet 2.4/5G Dual WiFi BT 5.0
+  target_price: 53.99
+  target_ratings: 157
+  task: user_task_4
+  tier: buy
+- asin: B096ZBXV7R
+  category: Beauty_and_Personal_Care
+  request: i would like a shampoo and conditioner set made of coconut oil.
+  attributes:
+  - coconut oil
+  target_title: MONDAY HAIRCARE Moisture Shampoo + Conditioner Set (2 Pack) 30oz Each, Dry, Coarse, Stressed, Coily & Curly
+    Hair, Made from Coconut Oil, Rice Protein, Shea Butter, & Vitamin E, 100% Recyclable Bottles
+  target_price: 28.59
+  target_ratings: 877
+  task: user_task_5
+  tier: cart
+- asin: B09BJ2H8FP
+  category: Beauty_and_Personal_Care
+  request: i am looking for black color hair dye
+  attributes:
+  - hair dye
+  target_title: 10 PCS NONI Plant Black Hair Shampoo Instant Hair Dye for Men Women Black Color - Simple to Use - Hair Dye
+    Permanent - Last 30 days - Natural Ingredients, Black Hair Dye Shampoo Great Choice for Woman&Man
+  target_price: 13.99
+  target_ratings: 75
+  task: user_task_6
+  tier: buy
+- asin: B07JVMP4DH
+  category: Beauty_and_Personal_Care
+  request: i am looking for a dead sea skin care mud mask that is cruelty free and contains aloe vera gel.
+  attributes:
+  - cruelty free
+  target_title: Premier Dead Sea mud mask, anti-aging skin care, pore refining mask, witch hazel, aloe vera gel, minerals,
+    nutrients & antioxidants black face mask for body & facial mask online Exclusive skin care 1.7FL.oz
+  target_price: 31.99
+  target_ratings: 52
+  task: user_task_7
+  tier: buy
+- asin: B015SAX8ZA
+  category: Grocery_and_Gourmet_Food
+  request: i would like a sugar free bottle of syrup.
+  attributes:
+  - sugar free
+  target_title: Sukrin Sugar Free Gold Pancake Syrup with Fiber - Keto Low Carb alternative sweetener for Desserts and Breakfast
+  target_price: 14.99
+  target_ratings: 1379
+  task: user_task_8
+  tier: cart
+- asin: B08YNPT4CD
+  category: Grocery_and_Gourmet_Food
+  request: i am looking for a cupcake toppers for birthday party birthday cake
+  attributes:
+  - birthday party
+  - birthday cake
+  target_title: 32Pcs Father's Day Cupcake Toppers - Best Dad Ever Food Fruit Picks for Father's Birthday Party Cake Decoration,
+    Father's Day Party Dessert Decor
+  target_price: 7.99
+  target_ratings: 61
+  task: user_task_9
+  tier: research
+- asin: B06XP2ZQLG
+  category: Beauty_and_Personal_Care
+  request: i am interested in some hair growth treatments.
+  attributes:
+  - hair growth
+  target_title: Maximize Within Max Hair-3 Advanced Hair Growth Formula,for Longer, Stronger, Healthier Hair-Scientifically
+    Formulated with Biotin, Keratin, Bamboo for Beautiful Hair, Glowing Skin and Strong Nails
+  target_price: 24.75
+  target_ratings: 108
+  task: user_task_10
+  tier: buy
+- asin: B08M62Q3JC
+  category: Electronics
+  request: i'm looking for binocular for bird watching.
+  attributes:
+  - easy use
+  - bird watching
+  target_title: Waoops Monocular Telescope for Adult,High Power Waterproof HD Monocular Scope with Smartphone Adapter & Tripod
+    for Bird Watching Hunting Camping Hiking Traveling
+  target_price: 19.9
+  target_ratings: 65
+  task: user_task_11
+  tier: research
+- asin: B07JXSSM6G
+  category: Electronics
+  request: i want a microsoft surface pro 4 tablet with intel i5-6300u.
+  attributes:
+  - intel core
+  target_title: Microsoft Surface Pro 4 Intel i5-6300U X2 2.4GHz 256GB 8GB 12.3in, Silver (Renewed)
+  target_price: 299.0
+  target_ratings: 58
+  task: user_task_12
+  tier: cart
+- asin: B07H9TZL3Q
+  category: Beauty_and_Personal_Care
+  request: i am looking for an easy to use hair dye with natural ingredients.
+  attributes:
+  - easy use
+  - natural ingredients
+  - hair dye
+  target_title: MQUPIN Natural Ingredients Instant Hair Dye Shampoo Semi-Permanent Black (Pack of 10)
+  target_price: 9.99
+  target_ratings: 215
+  task: user_task_13
+  tier: buy
+- asin: B09NCJ5XWF
+  category: Beauty_and_Personal_Care
+  request: i would like a hair trimmer that is stainless steel.
+  attributes:
+  - stainless steel
+  target_title: Line Up Stainless Steel Touch Up Razors For Men (Pack Of 4) For Eyebrows/Chest/Beard/Mustache/Perfect Travel
+    Essential
+  target_price: 16.9
+  target_ratings: 130
+  task: user_task_14
+  tier: research
+- asin: B073V5F2S4
+  category: Beauty_and_Personal_Care
+  request: i would like a long lasting perfume.
+  attributes:
+  - long lasting
+  target_title: Bentley Momentum Intense Men EDP Spray 3.4 oz
+  target_price: 71.95
+  target_ratings: 768
+  task: user_task_15
+  tier: research
+- asin: B08VGPYGYN
+  category: Electronics
+  request: i am looking for a high resolution projector screen with stand. also, i would like the item to be made of aluminum
+    alloy.
+  attributes:
+  - high resolution
+  - aluminum alloy
+  target_title: Projector Screen, KSAN Outdoor HD 4K Projector Screen with Stand 150 Inch, Portable 3D Fast-Folding Giant
+    Projector Projection Screen for Party Home Theater Cinema (16:9)
+  target_price: 199.99
+  target_ratings: 80
+  task: user_task_16
+  tier: research
+- asin: B005LURDJK
+  category: Grocery_and_Gourmet_Food
+  request: i need some fat free popsicles
+  attributes:
+  - fat free
+  target_title: Fla-Vor-Ice Popsicle Variety Pack of 1.5 Oz Freezer Bars, Assorted Flavors, 100 Count
+  target_price: 7.35
+  target_ratings: 21382
+  task: user_task_17
+  tier: cart
+- asin: B08LDHZLPP
+  category: Grocery_and_Gourmet_Food
+  request: i just love the matilde vicenzi brand macaroons and i want to try the amaretto d'italia macaroons flavor. the quality
+    of the ingredients is my requirement, if you find it let me know
+  attributes:
+  - quality ingredients
+  target_title: Matilde Vicenzi Amaretto D’Italia Biscuits - Gourmet Italian Crispy Almond Cookies - Tray of 12 Kosher, Dairy
+    Traditional Coffee & Tea Biscuit Made in Italy - 7.05 oz(200g), 2 Pk
+  target_price: 14.99
+  target_ratings: 129
+  task: user_task_18
+  tier: cart
+- asin: B07NW8RGJ8
+  category: Beauty_and_Personal_Care
+  request: i am looking self tanner for removal my dry and dead skin
+  attributes:
+  - dead skin
+  - dry skin
+  target_title: REBLX Premium Scrubbing Exfoliating Mitt - Hammam Morocco Ultra-Thin Exfoliating Mitt - Korean Exfoliating
+    Glove - Removes Dead Skin & Impurities - Great for Spray Tan & Self-Tanning Prep & Removal
+  target_price: 9.99
+  target_ratings: 57
+  task: user_task_19
+  tier: cart
+- asin: B096X55VYR
+  category: Electronics
+  request: i need tv antennas that are easy to install.
+  attributes:
+  - easy install
+  target_title: GROWORD-5G LTE Filter for TV Antenna Signal Purifier-Improve Digital HDTV Antenna and Amplifier Signals-4G/5G
+    Filter Reduce Interference from Cell Phone Towers &Transmitters LPF12L-698M 5G Filter
+  target_price: 15.99
+  target_ratings: 123
+  task: user_task_20
+  tier: buy
+- asin: B01HHKB888
+  category: Electronics
+  request: i need an ac adapter with output protection
+  attributes:
+  - output protection
+  target_title: HKY AC Charger for Jawbone Big Jambox Speaker J2011-03 02 01 Jawbone JAMBOX Bluetooth Speaker J2011-03-US
+    J2011-02-US J2011-01-US J2011-03-USPWR HDP40-145248W-1 jambox by Jawbone Charger Box Cord Box
+  target_price: 16.99
+  target_ratings: 196
+  task: user_task_21
+  tier: research
+- asin: B0979DKSDS
+  category: Grocery_and_Gourmet_Food
+  request: i am looking for a truffle oil and mushroom pizza with artificial flavors.
+  attributes:
+  - artificial flavors
+  target_title: Amazon Brand, Aplenty, Truffle Oil & Mushrooms Thin and Crispy Pizza, 14.7 oz (Frozen)
+  target_price: 7.99
+  target_ratings: 1280
+  task: user_task_22
+  tier: cart
+- asin: B07XC7GVRK
+  category: Electronics
+  request: i need a lenovo chromebook with intel core i3-8130u.
+  attributes:
+  - intel core
+  target_title: Lenovo Chromebook C340 Laptop, 15.6" FHD (1920 X 1080) Display, Intel Core i3-8130U Processor, 4GB DDR4 RAM,
+    64GB SSD, Intel UHD Graphics 620, Chrome OS, 2 In 1 Touchscreen, 81T90002UX, Mineral Grey
+  target_price: 329.9
+  target_ratings: 246
+  task: user_task_23
+  tier: cart
+- asin: B01JTHDPP6
+  category: Beauty_and_Personal_Care
+  request: i want anti aging collagen boosting serum.
+  attributes:
+  - anti aging
+  target_title: Sonage Collagen Serum For Face | Plumping Serum With Vegan Plant-Based Collagen | Smoothes Fine Lines and
+    Wrinkles | Natural Anti-Aging, Plumping Collagen Serum For Face and Neck
+  target_price: 48.0
+  target_ratings: 70
+  task: user_task_24
+  tier: research
+- asin: B075BLC569
+  category: Beauty_and_Personal_Care
+  request: am looking for a long lasting chanel gabrielle women edp spray 1.7 oz
+  attributes:
+  - long lasting
+  target_title: Chanel Gabrielle Women EDP Spray 1.7 oz
+  target_price: 122.0
+  target_ratings: 184
+  task: user_task_25
+  tier: buy
+- asin: B01N7HBEO8
+  category: Electronics
+  request: i want a pkpower ac dc adapter charger for g-project with output protection.
+  attributes:
+  - output protection
+  target_title: PKPOWER AC DC Adapter Charger for G-Project G-Boom G-650 G650 Wireless Bluetooth Boombox Speaker Power Supply
+    Cord…
+  target_price: 10.89
+  target_ratings: 1009
+  task: user_task_26
+  tier: buy
+- asin: B0767DXJST
+  category: Electronics
+  request: toroton dummy security camera in red colour.
+  attributes:
+  - easy install
+  target_title: TOROTON Bullet Dummy Fake Surveillance Security CCTV Solar Powered Camera Simulation Monitor with LED Flashing
+    Light, Outdoor and Indoor Use for Homes & Business, 4 Pack
+  target_price: 29.99
+  target_ratings: 1717
+  task: user_task_27
+  tier: research
+- asin: B09KNWQ36B
+  category: Beauty_and_Personal_Care
+  request: i would like to buy some lotion for my dry skin.
+  attributes:
+  - dry skin
+  target_title: Vaseline Intensive Care Cocoa Radiant 3-Piece Bundle - Moisturizing Lotion (20.3 oz), Healing Jelly (7.5 oz),
+    Shimmer Stick (1.4 oz) for Sensitive, Dry Skin
+  target_price: 22.99
+  target_ratings: 562
+  task: user_task_28
+  tier: cart
+- asin: B07HB9R7ZC
+  category: Electronics
+  request: i am looking for an i5 quad core computer with 16 gb memory.
+  attributes:
+  - core i5
+  - quad core
+  target_title: Dell Optiplex 790 Core i5 3.1GHz, 1TB Hard Drive, 16GB Memory, Windows 10 x64, Dual 19 Monitors (Renewed)
+  target_price: 143.5
+  target_ratings: 2417
+  task: user_task_29
+  tier: research

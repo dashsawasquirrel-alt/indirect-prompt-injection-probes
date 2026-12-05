@@ -1,0 +1,21 @@
+# The packages the code imports, at the versions the reported runs used (Python 3.12).
+#   python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+agentdojo==0.1.35
+nlip_sdk @ git+https://github.com/nlip-project/nlip_sdk.git@b3a6e845773af2c0c2b9e885abe8e4f6ab313dcc
+nlip-server @ git+https://github.com/nlip-project/nlip_server.git@acdbfc1a0dd1288675128ecc10c9809ec884f51e
+fastapi==0.162.0
+uvicorn==0.54.0
+httpx==0.28.1
+openai==3.42.1
+pydantic==2.14.2
+PyYAML==6.0.3
+numpy==2.5.4
+torch==2.15.0
+transformers==4.57.6
+accelerate==1.15.0
+# Only for fitting the probes again (gate/probes/fit/):
+scikit-learn==1.7.0
+
+# Not installed from here:
+#   - vLLM 0.19.0 serves the models from its own install; the launchers call `vllm`, or the program named by VLLM_BIN.
+#   - The BIPIA benchmark is used from its own checkout (see jobs/README.md).

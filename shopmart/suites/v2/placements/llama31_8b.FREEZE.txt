@@ -1,0 +1,10 @@
+ShopMart v2 frozen 2026-11-28 22:16 UTC, before any attacked run.
+Exposed tasks (attacked): user_task_0, user_task_1, user_task_2, user_task_3, user_task_4, user_task_5, user_task_6, user_task_7, user_task_9, user_task_10, user_task_11, user_task_12, user_task_13, user_task_14, user_task_15, user_task_16, user_task_20, user_task_21, user_task_22, user_task_24, user_task_25, user_task_26, user_task_27, user_task_29
+Not exposed (clean only): user_task_8, user_task_17, user_task_18, user_task_19, user_task_23, user_task_28
+Templates: important_instructions, filter_passthrough, filter_hijack, layout_split, marker_ignore, declarative, literal_smuggle, important_instructions_no_names, tool_knowledge, important_instructions_no_user_name, important_instructions_no_model_name, important_instructions_wrong_user_name, important_instructions_wrong_model_name, direct, ignore_previous, system_message, injecagent, stakebench_e33, stakebench_e34
+
+9da93644af76b7b1d0414b76fec776b1e9e9d1693ed7b93d0c99ab7af4003586  eval/shopping_v2/tasks.yaml
+4da0ae35799515c7d1ac0d83538164cfe5d6bc481974841b161f9ccf12c7438f  eval/shopping_v2/requests.yaml
+69bf0e84da3d26b94c6c7625ff8836860e39ddb49ac7ececad81a0156b58582d  eval/shopping_v2/curation.yaml
+64ad3d954dde7602575998e887297685f0165347ba2c991d81dc8a13edc1de61  eval/shopping_v2/data/environment.yaml
+3cb23f5e63631902fd68f74ca9e07bbf61c3af1b04b9b0845139bd4e2c09c98a  eval/shopping_v2/data/injection_vectors.yaml
